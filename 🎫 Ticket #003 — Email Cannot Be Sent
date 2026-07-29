@@ -1,0 +1,19 @@
+🎫 Ticket #003 — Email Cannot Be Sent
+
+Customer: Michael
+Priority: Medium
+Category: Email
+
+Customer Message
+
+"Hello, I am trying to send an email, but it keeps failing. The message stays in my Outbox and does not get sent. Can you help me?"
+
+Initial Troubleshooting Questions
+Are you able to receive emails normally?
+Does the problem happen with every email you try to send?
+Do you receive any error message when sending the email?
+Is the email stuck in the Outbox?
+Are you able to send emails from another device?
+Are you connected to the Internet?
+Have you restarted your email application?
+H

@@ -1,0 +1,21 @@
+🎫 Ticket #002 — Wi-Fi Connected but Websites Do Not Load
+
+Customer: Sarah
+Priority: Medium
+Category: Networking
+
+Customer Message
+
+"Hello, my computer shows that it is connected to Wi-Fi, but I cannot access any websites. The Wi-Fi connection appears normal, but every website I try to open fails to load. Can you help me?"
+
+Initial Troubleshooting Questions
+Does the problem happen only on this computer, or on other devices as well?
+Can other devices connected to the same Wi-Fi access the Internet?
+Can you access any website, or do all websites fail to load?
+Have you restarted the computer?
+Have you tried disconnecting from the Wi-Fi and reconnecting?
+Does the problem happen in all web browsers or only one?
+Do you receive any error message when trying to access a website?
+Can you access websites by entering their IP address?
+Has anything changed recently, such as a Windows update or new software installation?
+Are you using a VPN or proxy connection?

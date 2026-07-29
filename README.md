@@ -40,3 +40,21 @@ Communicate the result clearly to the customer
 Goal
 
 To develop and demonstrate practical IT Support skills through realistic troubleshooting scenarios and professional customer communication.
+
+Portfolio Structure
+
+This portfolio contains realistic IT Support scenarios covering:
+
+Network and Internet troubleshooting
+Wi-Fi connectivity
+Email troubleshooting
+Printer and hardware issues
+User login and account issues
+
+Each ticket follows a structured support process:
+
+Customer Issue → Troubleshooting → Diagnosis → Resolution → Verification
+
+Contact
+
+This portfolio is part of my IT Support learning journey and is continuously being improved with new practical scenarios and troubleshooting exercises.

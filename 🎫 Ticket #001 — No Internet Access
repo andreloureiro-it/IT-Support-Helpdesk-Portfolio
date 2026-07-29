@@ -19,3 +19,19 @@ Have you tried turning Wi-Fi off and on again?
 Do you see any error message when trying to open a website?
 Does the problem happen in all web browsers or only one?
 Has there been any recent change to the computer, such as a Windows update or new software installation?
+Troubleshooting Process
+
+Step 1 — Gather Information
+
+The customer was asked several questions to determine whether the issue was related to the computer, the Wi-Fi network, or the Internet connection.
+
+Step 2 — Initial Checks
+
+The following checks will be performed:
+
+Verify the computer's network connection.
+Check the IP address configuration.
+Test connectivity to the local network.
+Test Internet connectivity.
+Test DNS resolution.
+

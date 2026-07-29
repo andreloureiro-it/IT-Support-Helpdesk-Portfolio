@@ -1,16 +1,21 @@
 🎫 Ticket #001 — No Internet Access
 
-Cliente: João
-Prioridade: Medium
-Categoria: Network
+Customer: João
+Priority: Medium
+Category: Network
 
-Mensagem do cliente
+Customer Message
 
-Olá, desde esta manhã o meu computador está ligado ao Wi-Fi, mas não consigo abrir nenhum site. O ícone do Wi-Fi aparece normalmente. Podem ajudar-me?
+"Hello, since this morning my computer has been connected to Wi-Fi, but I can't open any websites. The Wi-Fi icon appears normally. Can you help me?"
 
-Perguntas iniciais ao cliente
-O problema acontece apenas neste computador ou também noutros dispositivos?
-Outros dispositivos ligados ao mesmo Wi-Fi conseguem aceder à Internet?
-Consegues abrir algum site ou nenhum site funciona?
-Já reiniciaste o computador?
-Aparece alguma mensagem de erro quando tentas abrir um site?
+Initial Troubleshooting Questions
+Does the problem happen only on this computer, or on other devices as well?
+Can other devices connected to the same Wi-Fi access the Internet?
+Can you open any website, or do none of them work?
+Is the computer connected to the correct Wi-Fi network?
+When exactly did the problem start?
+Have you restarted the computer since the problem started?
+Have you tried turning Wi-Fi off and on again?
+Do you see any error message when trying to open a website?
+Does the problem happen in all web browsers or only one?
+Has there been any recent change to the computer, such as a Windows update or new software installation?
